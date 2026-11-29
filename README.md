@@ -32,7 +32,6 @@
 <img src="./numpy-logo.png" width="50" height="50">
 <img src="./pandas-logo.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50">
-<img src="https://skillicons.dev/icons?i=git" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=postgres" width="50" height="50">
 
 <br>
