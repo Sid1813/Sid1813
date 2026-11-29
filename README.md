@@ -38,7 +38,6 @@
 <br>
 
 <!-- bottom row: 6 -->
-<img src="https://skillicons.dev/icons?i=cpp" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=mysql" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=azure" width="50" height="50">
 <img src="./databricks-logo.png" width="50" height="50">
