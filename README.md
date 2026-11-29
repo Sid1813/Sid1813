@@ -6,13 +6,13 @@
 
 ### i like turning data into something useful.
 
-**machine learning · deep learning · data science · data engineering**
+**machine learning · deep learning · data science · AI engineering · data engineering**
 
 ---
 
 ## about me
 
-- 🧠 fascinated by **machine learning & deep learning**
+- 🧠 fascinated by **AI, machine learning & deep learning**
 - 📊 love finding interesting things hidden inside **data**
 - ⚙️ interested in building the systems and pipelines that make data useful
 - 🔬 usually learning something, building something, or wondering *"what if?"*
