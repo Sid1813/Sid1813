@@ -24,25 +24,30 @@
 
 <p align="center">
 
-<!-- top row: 7 -->
+<!-- row 1: programming, ML & deep learning -->
 <img src="https://skillicons.dev/icons?i=python" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=pytorch" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=tensorflow" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=sklearn" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=opencv" width="50" height="50">
 <img src="./numpy-logo.png" width="50" height="50">
-<img src="./pandas-logo.png" width="50" height="50">
-<img src="https://skillicons.dev/icons?i=gcp" width="50" height="50">
-<img src="./Google%20ADK%20Robot%20Icon%20Logo.png" width="50" height="50">
-<img src="./Vertex%20AI%20Colorful%20Emblem.png" width="50" height="50">
-<img src="https://skillicons.dev/icons?i=postgres" width="50" height="50">
 
 <br>
 
-<!-- bottom row: 6 -->
-<img src="https://skillicons.dev/icons?i=mysql" width="50" height="50">
+<!-- row 2: data science, cloud & AI engineering -->
+<img src="./pandas-logo.png" width="50" height="50">
+<img src="https://skillicons.dev/icons?i=gcp" width="50" height="50">
+<img src="./google-adk-grey-tile.png" width="50" height="50">
+<img src="./vertex-ai-grey-tile.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=azure" width="50" height="50">
 <img src="./databricks-logo.png" width="50" height="50">
+
+<br>
+
+<!-- row 3: databases, productivity & development tools -->
+<img src="https://skillicons.dev/icons?i=postgres" width="50" height="50">
+<img src="https://skillicons.dev/icons?i=mysql" width="50" height="50">
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=git" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=linux" width="50" height="50">
 
