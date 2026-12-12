@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
   <img src="./goku-nimbus-banner-short.gif" width="100%" />
 </div>
 
@@ -37,8 +36,8 @@
 <!-- row 2: data science, cloud & AI engineering -->
 <img src="./pandas-logo.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50">
-<img src="./google-adk-grey-tile.png" width="50" height="50">
-<img src="./vertex-ai-grey-tile.png" width="50" height="50">
+<img src="./google-adk-grey-tile-50x50.png" width="50" height="50">
+<img src="./vertex-ai-grey-tile-50x50.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=azure" width="50" height="50">
 <img src="./databricks-logo.png" width="50" height="50">
 
