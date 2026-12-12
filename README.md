@@ -4,18 +4,18 @@
 
 # hey, i'm siddharth 👋
 
-### i like turning data into something useful.
+### i build intelligent systems with data, machine learning & AI
 
-**machine learning · deep learning · data science · AI engineering · data engineering**
+**data science · machine learning · data engineering · agentic AI**
 
 ---
 
 ## about me
 
-- 🧠 fascinated by **AI, machine learning & deep learning**
-- 📊 love finding interesting things hidden inside **data**
-- ⚙️ interested in building the systems and pipelines that make data useful
-- 🔬 usually learning something, building something, or wondering *"what if?"*
+- 🧠 data scientist working across data science and AI.**
+- ⚙️ interested in building end-to-end data pipelines and intelligent applications.
+- 🔬 enjoy experimenting with ML models, LLMs and emerging AI frameworks.
+- 🎬 Movie enthusiast · 🏋️ Gym regular · 🏔️ Adventure trekker · 🐈 Cat servant
 
 ---
 
