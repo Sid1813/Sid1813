@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="./goku-nimbus-banner-short.gif" width="100%" />
 </div>
@@ -32,6 +33,8 @@
 <img src="./numpy-logo.png" width="50" height="50">
 <img src="./pandas-logo.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=gcp" width="50" height="50">
+<img src="./Google%20ADK%20Robot%20Icon%20Logo.png" width="50" height="50">
+<img src="./Vertex%20AI%20Colorful%20Emblem.png" width="50" height="50">
 <img src="https://skillicons.dev/icons?i=postgres" width="50" height="50">
 
 <br>
