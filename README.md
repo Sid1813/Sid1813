@@ -12,7 +12,7 @@
 
 ## about me
 
-- 🧠 data scientist working across data science and AI.**
+- 🧠 data scientist working across data science and AI.
 - ⚙️ interested in building end-to-end data pipelines and intelligent applications.
 - 🔬 enjoy experimenting with ML models, LLMs and emerging AI frameworks.
 - 🎬 Movie enthusiast · 🏋️ Gym regular · 🏔️ Adventure trekker · 🐈 Cat servant
